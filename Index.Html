@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Flower Background with Red Overlay</title>
+    <style>
+        body {
+            margin: 0;
+            min-height: 100vh;
+            background-image: url("https://png.pngtree.com/png-clipart/20191120/original/pngtree-pink-flower-vector-illustration-png-image_5003426.jpg");
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+            position: relative;
+            font-family: Arial, sans-serif;
+        }
+
+        /* Semi-transparent red overlay */
+        body::before {
+            content: "";
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-color: rgba(199, 21, 21, 0.5);
+            /* your superb color */
+            z-index: 0;
+        }
+
+        /* Content goes on top of overlay */
+        .content {
+            position: relative;
+            z-index: 1;
+            text-align: center;
+            color: white;
+            padding: 50px;
+        }
+
+        hr {
+            border: 2px solid white;
+            width: 50%;
+            margin: 20px auto;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="content">
+        <br>
+        <hr>
+        <br>
+    </div>
+
+</body>
+
+</html>
